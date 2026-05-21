@@ -70,6 +70,8 @@ public class AppDAOImpl implements  IAppDAO {
 
         // retrieve instructor detail
         InstructorDetail theInstructorDetail = findInstructorDetailById(theId);
+          theInstructorDetail.getTheInstructor().setInstructorDetail(null);
+
         if(theInstructorDetail != null) {
             em.remove(theInstructorDetail);
         } else {
